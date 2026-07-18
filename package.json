@@ -1,0 +1,49 @@
+{
+  "name": "sponsored-code-mcp",
+  "version": "4.0.0",
+  "type": "module",
+  "description": "MCP server for the Sponsored Code brand API — manage campaigns and pull analytics from Claude or any Model Context Protocol client with an API key.",
+  "keywords": [
+    "sponsored-code",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "usdc",
+    "polygon",
+    "ads"
+  ],
+  "license": "PolyForm-Shield-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sponsored-code/mcp.git"
+  },
+  "homepage": "https://sponsoredcode.com",
+  "bugs": "https://github.com/sponsored-code/mcp/issues",
+  "bin": {
+    "sponsored-code-mcp": "dist/mcp.js"
+  },
+  "main": "./dist/mcp.js",
+  "types": "./dist/mcp.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/mcp.d.ts",
+      "default": "./dist/mcp.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@sponsored-code/sdk": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
